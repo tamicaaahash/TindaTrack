@@ -1,0 +1,1 @@
+Place your TindaTrack logo, product images, and other image files in this folder. The starter project currently uses CSS text styling and does not require images.

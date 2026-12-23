@@ -1,0 +1,12 @@
+{
+  "name": "tindatrack",
+  "version": "2.0.0",
+  "description": "Sari-sari store management and product purchasing demo with a Node.js backend",
+  "main": "server.js",
+  "scripts": {"start": "node server.js", "dev": "node dev.js", "test": "node --test"},
+  "keywords": ["sari-sari-store", "inventory", "sales", "admin-dashboard"],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {"@capacitor/android": "^9.1.0", "@capacitor/core": "^9.1.0"},
+  "devDependencies": {"@capacitor/cli": "^9.1.0"}
+}

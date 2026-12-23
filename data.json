@@ -1,0 +1,269 @@
+{
+  "users": [
+    {
+      "id": "admin",
+      "name": "TindaTrack Admin",
+      "storeName": "TindaTrack",
+      "email": "admin@tindatrack.test",
+      "salt": "b0465e63d5deebe1841f3e647a3f1ea8",
+      "hash": "3656801bc6a1a38442aefbf26c0bf183b83c607289c71efa41b92fd491461630c056270ac7ce6838eb16bae27768b9bf6e6200b8360df9b48d0d8e1b31e96cea",
+      "role": "admin",
+      "token": null
+    },
+    {
+      "id": "cd051d04-ae5f-4c21-aadc-c6d4dd098d20",
+      "name": "aquila tamica batulan",
+      "storeName": "Aling Tasing Store",
+      "email": "batulanaquila7@gmail.com",
+      "salt": "2ddb2c9178276891b7cb86261182634a",
+      "hash": "b0eda3acf554c77276428a860c33ea6b44e013578b9456b111df45890a53517351ea4e8f04d30730ff8bc248336d15d534edb540259ac41eaa7292f2855bcea9",
+      "role": "owner",
+      "token": "1964ec6ecc455de703abcca80be071c928d8b1be3b55143df7b40882bc8eb9b2"
+    }
+  ],
+  "stores": {
+    "admin": {
+      "products": [
+        {
+          "id": "p3",
+          "name": "Cream-O Cookies",
+          "category": "Biscuits",
+          "price": 8,
+          "qty": 35,
+          "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500",
+          "cost": 5.6
+        },
+        {
+          "id": "p4",
+          "name": "Lucky Me Pancit Canton",
+          "category": "Noodles",
+          "price": 15,
+          "qty": 50,
+          "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500",
+          "cost": 10.5
+        },
+        {
+          "id": "p5",
+          "name": "Canned Sardines",
+          "category": "Canned Goods",
+          "price": 25,
+          "qty": 24,
+          "image": "https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?w=500",
+          "cost": 17.5
+        },
+        {
+          "id": "p6",
+          "name": "Instant Coffee Sachet",
+          "category": "Coffee",
+          "price": 7,
+          "qty": 60,
+          "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500",
+          "cost": 4.8999999999999995
+        },
+        {
+          "id": "p7",
+          "name": "Bottled Water",
+          "category": "Beverages",
+          "price": 15,
+          "qty": 40,
+          "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500",
+          "cost": 10.5
+        },
+        {
+          "id": "p8",
+          "name": "Soft Drink",
+          "category": "Beverages",
+          "price": 20,
+          "qty": 36,
+          "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=500",
+          "cost": 14
+        },
+        {
+          "id": "p9",
+          "name": "Laundry Detergent",
+          "category": "Household",
+          "price": 12,
+          "qty": 25,
+          "image": "https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?w=500",
+          "cost": 8.399999999999999
+        },
+        {
+          "id": "p10",
+          "name": "Bath Soap",
+          "category": "Household",
+          "price": 18,
+          "qty": 30,
+          "image": "https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=500",
+          "cost": 12.6
+        },
+        {
+          "id": "p11",
+          "name": "Toothpaste",
+          "category": "Personal Care",
+          "price": 45,
+          "qty": 15,
+          "image": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=500",
+          "cost": 31.499999999999996
+        },
+        {
+          "id": "p12",
+          "name": "Dishwashing Liquid",
+          "category": "Household",
+          "price": 35,
+          "qty": 18,
+          "image": "https://images.unsplash.com/photo-1585832770485-e68a5dbfad52?w=500",
+          "cost": 24.5
+        },
+        {
+          "id": "6c03ca55-6b85-4945-87e4-b30742590019",
+          "name": "Oishi Potato Fries Cheese Flavor",
+          "category": "Junk Food",
+          "price": 10,
+          "cost": 5.75,
+          "qty": 30,
+          "image": "https://bf1af2.akinoncloudcdn.com/products/2024/09/09/59807/4c103ce6-2a4b-4f51-8c00-c0a81bc9c524.jpg",
+          "lowStock": 5
+        },
+        {
+          "id": "1361b8ad-0600-4de6-ba4a-3bafd0ac1548",
+          "name": "Lay’s Classic Potato Chips",
+          "category": "Junk Food",
+          "price": 20,
+          "cost": 15,
+          "qty": 30,
+          "image": "https://ever.ph/cdn/shop/files/100000096023-Lay_s-Classic-Potato-Chips-100g-260325.jpg?v=1774419152",
+          "lowStock": 5
+        },
+        {
+          "id": "d613fcfa-b8ab-4d8a-a5f9-5d126542bdd2",
+          "name": "Coca-Cola Original Taste Plastic Bottle",
+          "category": "Beverages",
+          "price": 19.99,
+          "cost": 15,
+          "qty": 30,
+          "image": "https://clink.ph/cdn/shop/products/MicrosoftTeams-image_142_800x.png?v=1618298507",
+          "lowStock": 5
+        }
+      ],
+      "sales": [],
+      "expenses": [],
+      "orders": []
+    },
+    "cd051d04-ae5f-4c21-aadc-c6d4dd098d20": {
+      "products": [
+        {
+          "id": "p1",
+          "name": "Piattos Cheese",
+          "category": "Junk Food",
+          "price": 22,
+          "qty": 30,
+          "image": "https://images.unsplash.com/photo-1621939514649-280e2aa2f736?w=500",
+          "cost": 15.399999999999999
+        },
+        {
+          "id": "p2",
+          "name": "Oishi Prawn Crackers",
+          "category": "Junk Food",
+          "price": 10,
+          "qty": 40,
+          "image": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=500",
+          "cost": 7
+        },
+        {
+          "id": "p3",
+          "name": "Cream-O Cookies",
+          "category": "Biscuits",
+          "price": 8,
+          "qty": 35,
+          "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500",
+          "cost": 5.6
+        },
+        {
+          "id": "p4",
+          "name": "Lucky Me Pancit Canton",
+          "category": "Noodles",
+          "price": 15,
+          "qty": 50,
+          "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500",
+          "cost": 10.5
+        },
+        {
+          "id": "p5",
+          "name": "Canned Sardines",
+          "category": "Canned Goods",
+          "price": 25,
+          "qty": 24,
+          "image": "https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?w=500",
+          "cost": 17.5
+        },
+        {
+          "id": "p6",
+          "name": "Instant Coffee Sachet",
+          "category": "Coffee",
+          "price": 7,
+          "qty": 60,
+          "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500",
+          "cost": 4.8999999999999995
+        },
+        {
+          "id": "p7",
+          "name": "Bottled Water",
+          "category": "Beverages",
+          "price": 15,
+          "qty": 40,
+          "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500",
+          "cost": 10.5
+        },
+        {
+          "id": "p8",
+          "name": "Soft Drink",
+          "category": "Beverages",
+          "price": 20,
+          "qty": 36,
+          "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=500",
+          "cost": 14
+        },
+        {
+          "id": "p9",
+          "name": "Laundry Detergent",
+          "category": "Household",
+          "price": 12,
+          "qty": 25,
+          "image": "https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?w=500",
+          "cost": 8.399999999999999
+        },
+        {
+          "id": "p10",
+          "name": "Bath Soap",
+          "category": "Household",
+          "price": 18,
+          "qty": 30,
+          "image": "https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=500",
+          "cost": 12.6
+        },
+        {
+          "id": "p11",
+          "name": "Toothpaste",
+          "category": "Personal Care",
+          "price": 45,
+          "qty": 15,
+          "image": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=500",
+          "cost": 31.499999999999996
+        },
+        {
+          "id": "p12",
+          "name": "Dishwashing Liquid",
+          "category": "Household",
+          "price": 35,
+          "qty": 18,
+          "image": "https://images.unsplash.com/photo-1585832770485-e68a5dbfad52?w=500",
+          "cost": 24.5
+        }
+      ],
+      "sales": [],
+      "expenses": [],
+      "orders": []
+    }
+  },
+  "orders": []
+}
